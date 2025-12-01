@@ -46,7 +46,7 @@ CREATE TABLE library_management.books (
 	is_available BOOLEAN
 );
 
--- Staff Tables
+-- Staff Table
 DROP TABLE IF EXISTS library_management.staff;
 CREATE TABLE library_management.staff (
 	staff_id TEXT PRIMARY KEY,
